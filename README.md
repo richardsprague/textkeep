@@ -1,5 +1,10 @@
 # TextKeep
 
+> **DEPRECATED**: This repository is no longer maintained.
+> The active version is now at [proofbound/textkeep](https://github.com/proofbound/textkeep).
+
+---
+
 A macOS app for exporting your iMessage conversations to Markdown files.
 
 ## Features
